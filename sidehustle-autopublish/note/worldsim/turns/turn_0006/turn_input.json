@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "worldId": "LYRA-001",
+  "turn": 6,
+  "previousTurn": 5,
+  "preparedFromStateHash": "f12ea8b848e1b0c120314a7c18b0bfdabe05990be2316f7fdda886e3fb85cae4",
+  "weather": {
+    "calendar": {
+      "year": 1,
+      "dayOfYear": 274,
+      "season": "autumn",
+      "seasonStage": "early_autumn"
+    },
+    "ARCUS": {
+      "coastalWindIndex": 59,
+      "rainIndex": 71,
+      "summary": "breezy coast"
+    },
+    "MIREA": {
+      "upperCatchmentRainIndex": 78,
+      "riverPressureIndex": 76,
+      "summary": "elevated river"
+    },
+    "VALD": {
+      "coldPressureIndex": 42,
+      "snowRiskIndex": 30,
+      "summary": "mild-to-cool highland week"
+    }
+  },
+  "proposals": {
+    "ARCUS": [
+      {
+        "policyId": "A_COASTAL_SURVEY",
+        "title": "既知海岸の外側へ7日間の測量航海を出す",
+        "topic": "exploration",
+        "urgency": 38.2,
+        "sponsorId": "ARC-0667",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "MIREA": [],
+    "VALD": [
+      {
+        "policyId": "V_MINE_INSPECTION",
+        "title": "オスク鉱谷の坑道支保を2日間点検する",
+        "topic": "mining",
+        "urgency": 65.86,
+        "sponsorId": "VAL-1119",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      },
+      {
+        "policyId": "V_PASS_SURVEY",
+        "title": "マルン峠の先を測る小規模調査隊を出す",
+        "topic": "exploration",
+        "urgency": 27.88,
+        "sponsorId": "VAL-1340",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ]
+  }
+}
