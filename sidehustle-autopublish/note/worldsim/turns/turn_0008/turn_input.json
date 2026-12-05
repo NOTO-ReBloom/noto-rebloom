@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "worldId": "LYRA-001",
+  "turn": 8,
+  "previousTurn": 7,
+  "preparedFromStateHash": "990fbb26e6b3eb5ea205dcddcc8eb657158a9b01ff43fe20278ab7a8070d1a53",
+  "weather": {
+    "calendar": {
+      "year": 1,
+      "dayOfYear": 288,
+      "season": "autumn",
+      "seasonStage": "mid_autumn"
+    },
+    "ARCUS": {
+      "coastalWindIndex": 55,
+      "rainIndex": 52,
+      "summary": "mostly workable coast"
+    },
+    "MIREA": {
+      "upperCatchmentRainIndex": 57,
+      "riverPressureIndex": 62,
+      "summary": "elevated river"
+    },
+    "VALD": {
+      "coldPressureIndex": 61,
+      "snowRiskIndex": 26,
+      "summary": "cold highland week"
+    }
+  },
+  "proposals": {
+    "ARCUS": [
+      {
+        "policyId": "A_COASTAL_SURVEY",
+        "title": "既知海岸の外側へ7日間の測量航海を出す",
+        "topic": "exploration",
+        "urgency": 40.4,
+        "sponsorId": "ARC-0667",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "MIREA": [],
+    "VALD": [
+      {
+        "policyId": "V_PASS_SURVEY",
+        "title": "マルン峠の先を測る小規模調査隊を出す",
+        "topic": "exploration",
+        "urgency": 29.88,
+        "sponsorId": "VAL-1340",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ]
+  }
+}
