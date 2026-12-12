@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "worldId": "LYRA-001",
+  "turn": 9,
+  "previousTurn": 8,
+  "preparedFromStateHash": "14d06704c4a4eaff852c19654620262f27943ac45fc271b794e41b2c3733efce",
+  "weather": {
+    "calendar": {
+      "year": 1,
+      "dayOfYear": 295,
+      "season": "autumn",
+      "seasonStage": "mid_autumn"
+    },
+    "ARCUS": {
+      "coastalWindIndex": 65,
+      "rainIndex": 51,
+      "summary": "breezy coast"
+    },
+    "MIREA": {
+      "upperCatchmentRainIndex": 73,
+      "riverPressureIndex": 66,
+      "summary": "elevated river"
+    },
+    "VALD": {
+      "coldPressureIndex": 57,
+      "snowRiskIndex": 37,
+      "summary": "cold highland week"
+    }
+  },
+  "proposals": {
+    "ARCUS": [
+      {
+        "policyId": "A_TIMBER_REPAIR",
+        "title": "船舶修理向け木材を一時優先配分する",
+        "topic": "repair",
+        "urgency": 68.71,
+        "sponsorId": "ARC-0010",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      },
+      {
+        "policyId": "A_HARBOR_SANITATION",
+        "title": "セラ港の排水・飲み水点検を優先する",
+        "topic": "health",
+        "urgency": 42.67,
+        "sponsorId": "ARC-1297",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "MIREA": [
+      {
+        "policyId": "M_GATE_CLEARING",
+        "title": "中流域の灌漑門と排水路を共同整備する",
+        "topic": "river",
+        "urgency": 66.75,
+        "sponsorId": "MIR-1162",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "VALD": []
+  }
+}
