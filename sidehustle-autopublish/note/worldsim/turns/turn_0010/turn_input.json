@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "worldId": "LYRA-001",
+  "turn": 10,
+  "previousTurn": 9,
+  "preparedFromStateHash": "f175417ca09e93d29005d268ecddb5097a16bab366d9e61961c3c272da5af954",
+  "weather": {
+    "calendar": {
+      "year": 1,
+      "dayOfYear": 302,
+      "season": "autumn",
+      "seasonStage": "mid_autumn"
+    },
+    "ARCUS": {
+      "coastalWindIndex": 53,
+      "rainIndex": 55,
+      "summary": "mostly workable coast"
+    },
+    "MIREA": {
+      "upperCatchmentRainIndex": 47,
+      "riverPressureIndex": 50,
+      "summary": "ordinary river conditions"
+    },
+    "VALD": {
+      "coldPressureIndex": 56,
+      "snowRiskIndex": 43,
+      "summary": "cold highland week"
+    }
+  },
+  "proposals": {
+    "ARCUS": [
+      {
+        "policyId": "A_INLAND_ROAD_REPAIR",
+        "title": "港とヴァレン平地を結ぶ道の補修を前倒しする",
+        "topic": "infrastructure",
+        "urgency": 49,
+        "sponsorId": "ARC-0667",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      },
+      {
+        "policyId": "A_COASTAL_SURVEY",
+        "title": "既知海岸の外側へ7日間の測量航海を出す",
+        "topic": "exploration",
+        "urgency": 42.6,
+        "sponsorId": "ARC-0667",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "MIREA": [
+      {
+        "policyId": "M_SPILLWAY_SURVEY",
+        "title": "放水路を造る前に流量・湿地影響を測る",
+        "topic": "river",
+        "urgency": 51.19,
+        "sponsorId": "MIR-0011",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "VALD": [
+      {
+        "policyId": "V_SMOKE_VENT",
+        "title": "煙の多い住居から換気改修を始める",
+        "topic": "health",
+        "urgency": 43.09,
+        "sponsorId": "VAL-1338",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      },
+      {
+        "policyId": "V_PASS_SURVEY",
+        "title": "マルン峠の先を測る小規模調査隊を出す",
+        "topic": "exploration",
+        "urgency": 31.88,
+        "sponsorId": "VAL-1340",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1481 @@
+{
+  "version": 1,
+  "turn": 10,
+  "weather": {
+    "calendar": {
+      "year": 1,
+      "dayOfYear": 302,
+      "season": "autumn",
+      "seasonStage": "mid_autumn"
+    },
+    "ARCUS": {
+      "coastalWindIndex": 53,
+      "rainIndex": 55,
+      "summary": "mostly workable coast"
+    },
+    "MIREA": {
+      "upperCatchmentRainIndex": 47,
+      "riverPressureIndex": 50,
+      "summary": "ordinary river conditions"
+    },
+    "VALD": {
+      "coldPressureIndex": 56,
+      "snowRiskIndex": 43,
+      "summary": "cold highland week"
+    }
+  },
+  "events": [
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "policy_vote",
+      "policyId": "A_INLAND_ROAD_REPAIR",
+      "title": "港とヴァレン平地を結ぶ道の補修を前倒しする",
+      "passed": true,
+      "yes": 8,
+      "no": 3,
+      "abstain": 1,
+      "yesShare": 0.7273
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "policy_vote",
+      "policyId": "A_COASTAL_SURVEY",
+      "title": "既知海岸の外側へ7日間の測量航海を出す",
+      "passed": false,
+      "yes": 1,
+      "no": 9,
+      "abstain": 2,
+      "yesShare": 0.1
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "food_balance",
+      "productionPersonDays": 11562,
+      "consumptionPersonDays": 12908,
+      "grossReserveDaysDelta": -0.73,
+      "storageSpoilageDays": 0,
+      "reserveDaysDelta": -0.73,
+      "rationMultiplier": 1,
+      "seasonModifier": 0.926,
+      "weatherModifier": 1
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "fuel_balance",
+      "productionPersonDays": 6704.8,
+      "ordinaryHouseholdProduction": 2581.6,
+      "specialistProduction": 3198.4,
+      "emergencyCollectionPersonDays": 0,
+      "collectionDaysPerPerson": 0,
+      "targetReserveDays": 74,
+      "prepMultiplier": 1.16,
+      "stockFactor": 0.95,
+      "resourceId": "R-ARCA-TIMBER-01",
+      "resourceDrawdownIndex": 0,
+      "opportunityFoodDays": 0,
+      "consumptionPersonDays": 5900.8,
+      "grossReserveDaysDelta": 0.436,
+      "storageLossDays": 0,
+      "reserveDaysDelta": 0.436,
+      "season": "autumn",
+      "weatherMultiplier": 1,
+      "conservationMultiplier": 1
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "demography",
+      "births": 0,
+      "deaths": 0,
+      "conceptions": 1,
+      "cancelledPregnancies": 0,
+      "activePregnanciesAfterTurn": 9
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "policy_vote",
+      "policyId": "M_SPILLWAY_SURVEY",
+      "title": "放水路を造る前に流量・湿地影響を測る",
+      "passed": true,
+      "yes": 6,
+      "no": 0,
+      "abstain": 4,
+      "yesShare": 1
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "food_balance",
+      "productionPersonDays": 17572.2,
+      "consumptionPersonDays": 15512,
+      "grossReserveDaysDelta": 0.93,
+      "storageSpoilageDays": 0,
+      "reserveDaysDelta": 0.93,
+      "rationMultiplier": 1,
+      "seasonModifier": 0.999,
+      "weatherModifier": 1
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "fuel_balance",
+      "productionPersonDays": 6474.2,
+      "ordinaryHouseholdProduction": 3102.4,
+      "specialistProduction": 2678.1,
+      "emergencyCollectionPersonDays": 0,
+      "collectionDaysPerPerson": 0,
+      "targetReserveDays": 68,
+      "prepMultiplier": 1.12,
+      "stockFactor": 1.014,
+      "resourceId": "R-MIR-WETLAND-01",
+      "resourceDrawdownIndex": 0,
+      "opportunityFoodDays": 0,
+      "consumptionPersonDays": 5540,
+      "grossReserveDaysDelta": 0.422,
+      "storageLossDays": 0,
+      "reserveDaysDelta": 0.422,
+      "season": "autumn",
+      "weatherMultiplier": 1,
+      "conservationMultiplier": 1
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "death_consequences",
+      "citizenId": "MIR-0690",
+      "householdId": "MIR-H0287",
+      "affectedRelations": 7,
+      "workerIncomeLoss": false
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "demography",
+      "births": 0,
+      "deaths": 1,
+      "conceptions": 0,
+      "cancelledPregnancies": 0,
+      "activePregnanciesAfterTurn": 4
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "project_completed",
+      "policyId": "V_FUEL_BUFFER",
+      "title": "冬前の共同燃料備蓄を通常より8日分厚くする"
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "policy_vote",
+      "policyId": "V_SMOKE_VENT",
+      "title": "煙の多い住居から換気改修を始める",
+      "passed": true,
+      "yes": 9,
+      "no": 0,
+      "abstain": 3,
+      "yesShare": 1
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "policy_vote",
+      "policyId": "V_PASS_SURVEY",
+      "title": "マルン峠の先を測る小規模調査隊を出す",
+      "passed": false,
+      "yes": 0,
+      "no": 12,
+      "abstain": 0,
+      "yesShare": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "food_balance",
+      "productionPersonDays": 8192.1,
+      "consumptionPersonDays": 9737,
+      "grossReserveDaysDelta": -1.111,
+      "storageSpoilageDays": 0,
+      "reserveDaysDelta": -1.111,
+      "rationMultiplier": 1,
+      "seasonModifier": 0.659,
+      "weatherModifier": 0.92
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "fuel_balance",
+      "productionPersonDays": 4952.9,
+      "ordinaryHouseholdProduction": 1947.4,
+      "specialistProduction": 1804.8,
+      "emergencyCollectionPersonDays": 0,
+      "collectionDaysPerPerson": 0,
+      "targetReserveDays": 104,
+      "prepMultiplier": 1.32,
+      "stockFactor": 0.989,
+      "resourceId": "R-VALD-TIMBER-01",
+      "resourceDrawdownIndex": 0,
+      "opportunityFoodDays": 0,
+      "consumptionPersonDays": 5725.4,
+      "grossReserveDaysDelta": -0.555,
+      "storageLossDays": 0,
+      "reserveDaysDelta": -0.555,
+      "season": "autumn",
+      "weatherMultiplier": 0.98,
+      "conservationMultiplier": 1
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-ARCA-FISH-01",
+      "before": 66.64,
+      "baseline": -0.12,
+      "regeneration": 0.083,
+      "after": 66.6
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-ARCA-TIMBER-01",
+      "before": 53.58,
+      "baseline": -0.18,
+      "regeneration": 0.116,
+      "after": 53.52
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-ARCA-CLAY-01",
+      "before": 74,
+      "baseline": 0,
+      "regeneration": 0,
+      "after": 74
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-MIR-GRAIN-01",
+      "before": 83.64,
+      "baseline": -0.08,
+      "regeneration": 0.041,
+      "after": 83.6
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-MIR-WETLAND-01",
+      "before": 77.65,
+      "baseline": 0.04,
+      "regeneration": 0.056,
+      "after": 77.75
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-MIR-STONE-01",
+      "before": 63,
+      "baseline": 0,
+      "regeneration": 0,
+      "after": 63
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-VALD-IRON-01",
+      "before": 87.66,
+      "baseline": -0.16,
+      "regeneration": 0,
+      "after": 87.5
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-VALD-COPPER-01",
+      "before": 60.55,
+      "baseline": -0.05,
+      "regeneration": 0,
+      "after": 60.5
+    },
+    {
+      "turn": 10,
+      "type": "resource_balance",
+      "resourceId": "R-VALD-TIMBER-01",
+      "before": 70.78,
+      "baseline": -0.1,
+      "regeneration": 0.073,
+      "after": 70.75
+    },
+    {
+      "turn": 10,
+      "type": "calendar_advance",
+      "from": {
+        "year": 1,
+        "dayOfYear": 302,
+        "absoluteDay": 302,
+        "season": "autumn"
+      },
+      "to": {
+        "year": 1,
+        "dayOfYear": 309,
+        "absoluteDay": 309,
+        "season": "autumn"
+      },
+      "days": 7
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1226",
+      "ageBefore": 29,
+      "ageAfter": 30,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1239",
+      "ageBefore": 48,
+      "ageAfter": 49,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1259",
+      "ageBefore": 54,
+      "ageAfter": 55,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1278",
+      "ageBefore": 35,
+      "ageAfter": 36,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1290",
+      "ageBefore": 51,
+      "ageAfter": 52,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1326",
+      "ageBefore": 20,
+      "ageAfter": 21,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1359",
+      "ageBefore": 74,
+      "ageAfter": 75,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1396",
+      "ageBefore": 38,
+      "ageAfter": 39,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1400",
+      "ageBefore": 15,
+      "ageAfter": 16,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1512",
+      "ageBefore": 18,
+      "ageAfter": 19,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1539",
+      "ageBefore": 6,
+      "ageAfter": 7,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1542",
+      "ageBefore": 77,
+      "ageAfter": 78,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0003",
+      "ageBefore": 36,
+      "ageAfter": 37,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0030",
+      "ageBefore": 20,
+      "ageAfter": 21,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0065",
+      "ageBefore": 35,
+      "ageAfter": 36,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0112",
+      "ageBefore": 29,
+      "ageAfter": 30,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0128",
+      "ageBefore": 70,
+      "ageAfter": 71,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0194",
+      "ageBefore": 36,
+      "ageAfter": 37,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0209",
+      "ageBefore": 5,
+      "ageAfter": 6,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0230",
+      "ageBefore": 14,
+      "ageAfter": 15,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0297",
+      "ageBefore": 19,
+      "ageAfter": 20,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0411",
+      "ageBefore": 15,
+      "ageAfter": 16,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0420",
+      "ageBefore": 53,
+      "ageAfter": 54,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0464",
+      "ageBefore": 1,
+      "ageAfter": 2,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0503",
+      "ageBefore": 32,
+      "ageAfter": 33,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0513",
+      "ageBefore": 46,
+      "ageAfter": 47,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0519",
+      "ageBefore": 27,
+      "ageAfter": 28,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0567",
+      "ageBefore": 24,
+      "ageAfter": 25,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0575",
+      "ageBefore": 57,
+      "ageAfter": 58,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0671",
+      "ageBefore": 39,
+      "ageAfter": 40,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0696",
+      "ageBefore": 10,
+      "ageAfter": 11,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0747",
+      "ageBefore": 15,
+      "ageAfter": 16,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0759",
+      "ageBefore": 5,
+      "ageAfter": 6,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0774",
+      "ageBefore": 13,
+      "ageAfter": 14,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0793",
+      "ageBefore": 40,
+      "ageAfter": 41,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0821",
+      "ageBefore": 7,
+      "ageAfter": 8,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0857",
+      "ageBefore": 7,
+      "ageAfter": 8,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0862",
+      "ageBefore": 68,
+      "ageAfter": 69,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0863",
+      "ageBefore": 46,
+      "ageAfter": 47,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0892",
+      "ageBefore": 71,
+      "ageAfter": 72,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-0957",
+      "ageBefore": 2,
+      "ageAfter": 3,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1030",
+      "ageBefore": 42,
+      "ageAfter": 43,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1079",
+      "ageBefore": 18,
+      "ageAfter": 19,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1776",
+      "ageBefore": 4,
+      "ageAfter": 5,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "birthday",
+      "citizenId": "ARC-1793",
+      "ageBefore": 55,
+      "ageAfter": 56,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "life_stage_transition",
+      "citizenId": "ARC-1400",
+      "age": 16,
+      "fromOccupationId": "student",
+      "toOccupationId": "apprentice",
+      "targetOccupationId": "orchard_keeper",
+      "reason": "entered_apprenticeship"
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "life_stage_transition",
+      "citizenId": "ARC-0209",
+      "age": 6,
+      "fromOccupationId": "child",
+      "toOccupationId": "student",
+      "targetOccupationId": null,
+      "reason": "school_age_reached"
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "life_stage_transition",
+      "citizenId": "ARC-0411",
+      "age": 16,
+      "fromOccupationId": "student",
+      "toOccupationId": "apprentice",
+      "targetOccupationId": "domestic_producer",
+      "reason": "entered_apprenticeship"
+    },
+    {
+      "turn": 10,
+      "country": "ARCUS",
+      "type": "life_stage_transition",
+      "citizenId": "ARC-0759",
+      "age": 6,
+      "fromOccupationId": "child",
+      "toOccupationId": "student",
+      "targetOccupationId": null,
+      "reason": "school_age_reached"
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1445",
+      "ageBefore": 60,
+      "ageAfter": 61,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1458",
+      "ageBefore": 58,
+      "ageAfter": 59,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1464",
+      "ageBefore": 0,
+      "ageAfter": 1,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1550",
+      "ageBefore": 8,
+      "ageAfter": 9,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1609",
+      "ageBefore": 55,
+      "ageAfter": 56,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1695",
+      "ageBefore": 25,
+      "ageAfter": 26,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1718",
+      "ageBefore": 63,
+      "ageAfter": 64,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1750",
+      "ageBefore": 13,
+      "ageAfter": 14,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1774",
+      "ageBefore": 25,
+      "ageAfter": 26,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1787",
+      "ageBefore": 6,
+      "ageAfter": 7,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1803",
+      "ageBefore": 26,
+      "ageAfter": 27,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1805",
+      "ageBefore": 2,
+      "ageAfter": 3,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1879",
+      "ageBefore": 59,
+      "ageAfter": 60,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0014",
+      "ageBefore": 26,
+      "ageAfter": 27,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0054",
+      "ageBefore": 57,
+      "ageAfter": 58,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0092",
+      "ageBefore": 40,
+      "ageAfter": 41,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0099",
+      "ageBefore": 11,
+      "ageAfter": 12,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0130",
+      "ageBefore": 23,
+      "ageAfter": 24,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0188",
+      "ageBefore": 53,
+      "ageAfter": 54,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0303",
+      "ageBefore": 45,
+      "ageAfter": 46,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0310",
+      "ageBefore": 41,
+      "ageAfter": 42,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0336",
+      "ageBefore": 78,
+      "ageAfter": 79,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0387",
+      "ageBefore": 53,
+      "ageAfter": 54,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0544",
+      "ageBefore": 49,
+      "ageAfter": 50,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0608",
+      "ageBefore": 8,
+      "ageAfter": 9,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0671",
+      "ageBefore": 9,
+      "ageAfter": 10,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0741",
+      "ageBefore": 19,
+      "ageAfter": 20,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0746",
+      "ageBefore": 29,
+      "ageAfter": 30,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0756",
+      "ageBefore": 65,
+      "ageAfter": 66,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0766",
+      "ageBefore": 34,
+      "ageAfter": 35,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0840",
+      "ageBefore": 17,
+      "ageAfter": 18,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0859",
+      "ageBefore": 2,
+      "ageAfter": 3,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0936",
+      "ageBefore": 17,
+      "ageAfter": 18,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0941",
+      "ageBefore": 28,
+      "ageAfter": 29,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0962",
+      "ageBefore": 46,
+      "ageAfter": 47,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0987",
+      "ageBefore": 46,
+      "ageAfter": 47,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-0993",
+      "ageBefore": 61,
+      "ageAfter": 62,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1029",
+      "ageBefore": 2,
+      "ageAfter": 3,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1034",
+      "ageBefore": 21,
+      "ageAfter": 22,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1048",
+      "ageBefore": 17,
+      "ageAfter": 18,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1169",
+      "ageBefore": 9,
+      "ageAfter": 10,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1903",
+      "ageBefore": 29,
+      "ageAfter": 30,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-1984",
+      "ageBefore": 10,
+      "ageAfter": 11,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-2053",
+      "ageBefore": 30,
+      "ageAfter": 31,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-2058",
+      "ageBefore": 5,
+      "ageAfter": 6,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-2158",
+      "ageBefore": 42,
+      "ageAfter": 43,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "birthday",
+      "citizenId": "MIR-2159",
+      "ageBefore": 48,
+      "ageAfter": 49,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "life_stage_transition",
+      "citizenId": "MIR-0840",
+      "age": 18,
+      "fromOccupationId": "apprentice",
+      "toOccupationId": "caregiver",
+      "targetOccupationId": null,
+      "reason": "entered_adult_occupation"
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "life_stage_transition",
+      "citizenId": "MIR-0936",
+      "age": 18,
+      "fromOccupationId": "apprentice",
+      "toOccupationId": "farmer",
+      "targetOccupationId": null,
+      "reason": "entered_adult_occupation"
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "life_stage_transition",
+      "citizenId": "MIR-1048",
+      "age": 18,
+      "fromOccupationId": "apprentice",
+      "toOccupationId": "caregiver",
+      "targetOccupationId": null,
+      "reason": "entered_adult_occupation"
+    },
+    {
+      "turn": 10,
+      "country": "MIREA",
+      "type": "life_stage_transition",
+      "citizenId": "MIR-2058",
+      "age": 6,
+      "fromOccupationId": "child",
+      "toOccupationId": "student",
+      "targetOccupationId": null,
+      "reason": "school_age_reached"
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0022",
+      "ageBefore": 66,
+      "ageAfter": 67,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0039",
+      "ageBefore": 44,
+      "ageAfter": 45,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0048",
+      "ageBefore": 52,
+      "ageAfter": 53,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0218",
+      "ageBefore": 8,
+      "ageAfter": 9,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0355",
+      "ageBefore": 28,
+      "ageAfter": 29,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0356",
+      "ageBefore": 25,
+      "ageAfter": 26,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0363",
+      "ageBefore": 53,
+      "ageAfter": 54,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0486",
+      "ageBefore": 12,
+      "ageAfter": 13,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0563",
+      "ageBefore": 24,
+      "ageAfter": 25,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0776",
+      "ageBefore": 0,
+      "ageAfter": 1,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0871",
+      "ageBefore": 47,
+      "ageAfter": 48,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0890",
+      "ageBefore": 16,
+      "ageAfter": 17,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0895",
+      "ageBefore": 53,
+      "ageAfter": 54,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0930",
+      "ageBefore": 16,
+      "ageAfter": 17,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-0968",
+      "ageBefore": 54,
+      "ageAfter": 55,
+      "healthDelta": -0.15
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1007",
+      "ageBefore": 69,
+      "ageAfter": 70,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1361",
+      "ageBefore": 44,
+      "ageAfter": 45,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1387",
+      "ageBefore": 44,
+      "ageAfter": 45,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1084",
+      "ageBefore": 32,
+      "ageAfter": 33,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1096",
+      "ageBefore": 76,
+      "ageAfter": 77,
+      "healthDelta": -0.35
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1142",
+      "ageBefore": 21,
+      "ageAfter": 22,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1150",
+      "ageBefore": 38,
+      "ageAfter": 39,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1155",
+      "ageBefore": 51,
+      "ageAfter": 52,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1164",
+      "ageBefore": 37,
+      "ageAfter": 38,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1181",
+      "ageBefore": 26,
+      "ageAfter": 27,
+      "healthDelta": 0
+    },
+    {
+      "turn": 10,
+      "country": "VALD",
+      "type": "birthday",
+      "citizenId": "VAL-1210",
+      "ageBefore": 29,
+      "ageAfter": 30,
+      "healthDelta": 0
+    }
+  ]
+}
