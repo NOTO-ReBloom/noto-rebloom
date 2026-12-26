@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "worldId": "LYRA-001",
+  "turn": 11,
+  "previousTurn": 10,
+  "preparedFromStateHash": "e63b6c04e8200b1a597a8b13bac74c9c263f6e229ff56d70c9e4104acb3585dc",
+  "weather": {
+    "calendar": {
+      "year": 1,
+      "dayOfYear": 309,
+      "season": "autumn",
+      "seasonStage": "late_autumn"
+    },
+    "ARCUS": {
+      "coastalWindIndex": 61,
+      "rainIndex": 62,
+      "summary": "breezy coast"
+    },
+    "MIREA": {
+      "upperCatchmentRainIndex": 69,
+      "riverPressureIndex": 67,
+      "summary": "elevated river"
+    },
+    "VALD": {
+      "coldPressureIndex": 62,
+      "snowRiskIndex": 41,
+      "summary": "cold highland week"
+    }
+  },
+  "proposals": {
+    "ARCUS": [],
+    "MIREA": [
+      {
+        "policyId": "M_GATE_CLEARING",
+        "title": "中流域の灌漑門と排水路を共同整備する",
+        "topic": "river",
+        "urgency": 61.2,
+        "sponsorId": "MIR-1162",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      },
+      {
+        "policyId": "M_WETLAND_BUFFER",
+        "title": "ソマ湿地周縁の新規排水を今季だけ止める",
+        "topic": "wetland",
+        "urgency": 43.46,
+        "sponsorId": "MIR-1162",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ],
+    "VALD": [
+      {
+        "policyId": "V_MINE_INSPECTION",
+        "title": "オスク鉱谷の坑道支保を2日間点検する",
+        "topic": "mining",
+        "urgency": 65.86,
+        "sponsorId": "VAL-1119",
+        "reason": "selected from current material conditions, local risk, policy cooldown and citizen information"
+      }
+    ]
+  }
+}
