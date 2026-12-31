@@ -24,16 +24,16 @@ window.RB_CONTENT = Object.freeze({
       }),
       Object.freeze({
         label: "次へ",
-        title: "次の活動を検討中",
-        description: "今回の手順や失敗も記録し、次の運営者が見返せるようにします",
+        title: "2027年の活動を企画中",
+        description: "地域の方と相談しながら、次の企画を考えています。内容・日程は未定です。",
         href: "thoughts.html",
         linkLabel: "活動の考え方"
       }),
       Object.freeze({
         label: "連携",
-        title: "連携相談を受付中",
-        description: "企業・団体・地域との今後の連携相談を受け付けています",
-        href: "partner.html",
+        title: "協賛パートナー募集",
+        description: "2027年の活動への協賛や物品提供についてご相談を受け付けています",
+        href: "partner.html#partnership",
         linkLabel: "協賛・協力"
       })
     ])

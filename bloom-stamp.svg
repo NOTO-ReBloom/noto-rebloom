@@ -1,9 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
-<defs><path id="curve" d="M80 80m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs>
-<circle cx="80" cy="80" r="77" fill="#ffe065" stroke="#fffdf3" stroke-width="5"/>
-<text fill="#4f2866" font-family="sans-serif" font-weight="bold" font-size="14"><textPath href="#curve" textLength="362" lengthAdjust="spacing">NOTO Re:Bloom  ✦  SUZU, ISHIKAWA  ✦ </textPath></text>
-<g stroke="#492158" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
-<path fill="#c59ae6" d="M62 49C65 21 95 24 97 49C120 32 139 61 116 76C147 89 126 118 105 107C113 135 80 141 76 113C62 138 35 119 49 99C21 101 20 68 46 69C27 51 51 32 62 49Z"/>
-<path fill="#fffaf2" d="M80 55C114 55 112 102 80 103C50 103 48 56 80 55Z"/>
-<path fill="none" d="M72 71v6m15-6v6m-17 7q8 14 20-1"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+<linearGradient id="petal" x2=".2" y2="1"><stop stop-color="#6f2a8c"/><stop offset=".42" stop-color="#bd579e"/><stop offset=".78" stop-color="#f6aac7"/><stop offset="1" stop-color="#ffefdb"/></linearGradient>
+<g id="floret" stroke="#612764">
+<path d="M0 1C-4-10-19-13-19-31Q-18-46-8-49C-3-54 3-54 6-49C15-49 18-37 15-28C12-17 5-14 0 1Z" fill="url(#petal)" stroke-width="1.4"/>
+<path d="M0 -4Q-14-16-14-30Q-5-24-3-28Q3-23 11-33Q11-21 0-4" fill="#fff4df" stroke="none"/>
+<path d="M-5-17Q-16-35-11-41M-2-22Q-7-37-4-46M2-22Q9-35 9-41M0-29L2-39" stroke-width="1" opacity=".7"/>
+<path d="M0-2Q-10-24-1-25Q6-24 0-2" fill="#de789f" stroke-width=".9"/>
+</g>
+<g id="bloom"><use href="#floret" transform="translate(0 0) rotate(0.0) scale(1)"/><use href="#floret" transform="translate(0 0) rotate(36.0) scale(0.93)"/><use href="#floret" transform="translate(0 0) rotate(72.0) scale(1.04)"/><use href="#floret" transform="translate(0 0) rotate(108.0) scale(0.99)"/><use href="#floret" transform="translate(0 0) rotate(144.0) scale(0.95)"/><use href="#floret" transform="translate(0 0) rotate(180.0) scale(1)"/><use href="#floret" transform="translate(0 0) rotate(216.0) scale(0.93)"/><use href="#floret" transform="translate(0 0) rotate(252.0) scale(1.04)"/><use href="#floret" transform="translate(0 0) rotate(288.0) scale(0.99)"/><use href="#floret" transform="translate(0 0) rotate(324.0) scale(0.95)"/><circle r="14" fill="#70286b"/><use href="#floret" transform="translate(0 0) rotate(14) scale(0.56)"/><use href="#floret" transform="translate(0 0) rotate(65) scale(0.56)"/><use href="#floret" transform="translate(0 0) rotate(116) scale(0.56)"/><use href="#floret" transform="translate(0 0) rotate(167) scale(0.56)"/><use href="#floret" transform="translate(0 0) rotate(218) scale(0.56)"/><use href="#floret" transform="translate(0 0) rotate(269) scale(0.56)"/><use href="#floret" transform="translate(0 0) rotate(320) scale(0.56)"/><circle r="7" fill="#f8ba49" stroke="#612764" stroke-width="2"/>
+<path d="M-3-1h1m5 2h1M0 4h1M1-4h1" stroke="#723467" stroke-width="2"/></g>
+<g id="leaf">
+<path d="M0 0C-11-9-21-35-5-47Q6-55 12-38Q20-20 0 0" fill="currentColor" stroke="#194f48" stroke-width="1.4"/>
+<path d="M0 0L1-41M0-9L8-22M1-20L-8-32M1-28L6-36M0-13L-6-20" stroke="#fff2c5" stroke-width="1.3"/>
+</g>
+<g id="sprig">
+<path d="M0 0Q-15-67 0-134" stroke="#205546" stroke-width="3"/>
+<use href="#leaf" transform="translate(-4 -22) rotate(-58) scale(1)"/><use href="#leaf" transform="translate(-5 -25) rotate(64) scale(0.87)"/><use href="#leaf" transform="translate(-7 -57) rotate(-64) scale(1.18)"/><use href="#leaf" transform="translate(-6 -59) rotate(63) scale(1.12)"/><use href="#leaf" transform="translate(-5 -94) rotate(-55) scale(1)"/><use href="#leaf" transform="translate(-5 -92) rotate(54) scale(0.96)"/><use href="#leaf" transform="translate(0 -123) rotate(0) scale(0.93)"/></g>
+</defs>
+<defs><clipPath id="land"><path d="M49 200V147A131 118 0 0 1 311 147V200Z"/></clipPath></defs>
+<path d="M26 320V148C26-39 334-39 334 148V320Q336 339 315 339H45Q26 339 26 320Z" fill="#fff5d9" stroke="#fffdf6" stroke-width="12"/>
+<path d="M36 320V148C36-24 324-24 324 148V320Q324 329 315 329H45Q36 329 36 320Z" stroke="#5f3178" stroke-width="5"/>
+<g clip-path="url(#land)">
+<rect x="40" y="22" width="280" height="191" fill="#ffdf83"/>
+<g stroke="#f3b348" stroke-width="3"><path transform="rotate(-90 167 121)" d="M167 76V18"/><path transform="rotate(-80 167 121)" d="M167 76V18"/><path transform="rotate(-70 167 121)" d="M167 76V18"/><path transform="rotate(-60 167 121)" d="M167 76V18"/><path transform="rotate(-50 167 121)" d="M167 76V18"/><path transform="rotate(-40 167 121)" d="M167 76V18"/><path transform="rotate(-30 167 121)" d="M167 76V18"/><path transform="rotate(-20 167 121)" d="M167 76V18"/><path transform="rotate(-10 167 121)" d="M167 76V18"/><path transform="rotate(0 167 121)" d="M167 76V18"/><path transform="rotate(10 167 121)" d="M167 76V18"/><path transform="rotate(20 167 121)" d="M167 76V18"/><path transform="rotate(30 167 121)" d="M167 76V18"/><path transform="rotate(40 167 121)" d="M167 76V18"/><path transform="rotate(50 167 121)" d="M167 76V18"/><path transform="rotate(60 167 121)" d="M167 76V18"/><path transform="rotate(70 167 121)" d="M167 76V18"/><path transform="rotate(80 167 121)" d="M167 76V18"/><path transform="rotate(90 167 121)" d="M167 76V18"/>
+</g><circle cx="167" cy="121" r="42" fill="#ef744f"/>
+<path d="M26 131L75 95L122 122L153 111L192 132L247 87L327 130V225H26" fill="#9766aa"/>
+<path d="M31 146Q107 78 180 146Q245 127 311 98L325 230H23Z" fill="#543367"/>
+<path d="M43 125Q112 149 225 148Q300 146 322 119V206H33Z" fill="#69a182"/>
+<g stroke="#fff5d9" stroke-width="5">
+<path d="M33 132Q128 174 321 144M38 155Q120 191 319 154M28 181Q91 200 209 175M183 155Q109 175 158 205M139 153Q59 174 80 202M214 156Q150 172 192 202"/></g>
+<path d="M77 87Q87 79 97 87Q105 74 119 75M221 63Q234 58 244 68Q252 61 262 64" stroke="#593767" stroke-width="5"/>
+</g>
+<path d="M49 200V147A131 118 0 0 1 311 147V200Z" stroke="#583468" stroke-width="4"/>
+<g stroke="#fff5d9" stroke-width="9"><circle cx="254" cy="146" r="49" fill="#fff5d9"/></g><use href="#bloom" transform="translate(254 146) rotate(11) scale(0.98)"/>
+<g fill="#58296f" text-anchor="middle" font-family="Georgia,serif" font-weight="bold">
+<text x="180" y="279" font-size="93" textLength="227" lengthAdjust="spacingAndGlyphs">2027</text>
+<text x="182" y="313" font-size="24" font-family="sans-serif" letter-spacing="4">NOTO · SUZU</text></g>
+</svg>
