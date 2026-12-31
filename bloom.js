@@ -7,22 +7,34 @@ function setMenu(visible){
   menu.textContent=visible?'閉じる　×':'メニュー　☰';
 }
 menu.onclick=()=>setMenu(!nav.classList.contains('shown'));
-document.addEventListener('click',e=>{if(!menu.contains(e.target)) setMenu(false)});
+function closeOutsideMenu(e){
+  if(nav.classList.contains('shown')&&!menu.contains(e.target)&&!nav.contains(e.target))setMenu(false);
+}
+document.addEventListener('click',closeOutsideMenu);
+document.addEventListener('focusin',closeOutsideMenu);
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+matchMedia('(max-width:1120px)').addEventListener('change',()=>setMenu(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('shown')){setMenu(false);menu.focus()}});
 function reveal(){
   let el=document.getElementById(location.hash.slice(1));
   if(!el)return;
   const target=el;
+  if(target.closest('.faq-list')&&search){
+    search.value='';
+    if(expand)expand.setAttribute('aria-expanded','true');
+    updateFaq();
+  }
   while(el){if(el.tagName==="DETAILS"){el.open=true;el.hidden=false;}el=el.parentElement}
   requestAnimationFrame(()=>target.scrollIntoView());
 }
 addEventListener('hashchange',reveal);
 addEventListener('DOMContentLoaded',()=>{
   if(!document.body.classList.contains('page-diagnosis'))reveal();
-  if(one('.latest')) for(const item of window.RB_CONTENT.journal.slice(0,3)){
+  if(one('.latest')) for(const item of window.RB_CONTENT?.journal?.slice(0,3)||[]){
     const link=document.createElement('a');
     link.href=item.href;
     const time=document.createElement('time');
+    time.dateTime=item.date;
     time.textContent=item.date.replaceAll('-','.');
     link.append(time,item.title);
     one('.latest').append(link);
@@ -84,35 +96,54 @@ if(one('.cover')){
    });
  }
 }
-const search=one('.find input');
-if(search)search.oninput=()=>{
- let n=0;
- const term=search.value.trim().normalize('NFKC');
- document.querySelectorAll('.faq-list details').forEach(d=>{
-   d.hidden=!d.textContent.normalize('NFKC').includes(term); if(!d.hidden)n++;
- });
- one('.count').textContent=term?(n?n+'件の質問':'一致する質問はありません。別の言葉で検索してください。'):'';
-};
-document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{
- const node=b.previousElementSibling;
- try {await navigator.clipboard.writeText(node.innerText); b.textContent='コピーしました'}
- catch{getSelection().selectAllChildren(node);b.textContent='選択した文字をコピーしてください'}
-});
-const expand=one('.expand');
-if(expand){
- const updateFaq=()=>{
-   const all=expand.getAttribute('aria-expanded')==='true';
-   expand.hidden=!!search.value.trim();
-   if(!expand.hidden) document.querySelectorAll('.faq-list details').forEach((d,i)=>d.hidden=!all&&i>=4);
-   expand.textContent=all?'4件に戻す　−':'全18件を表示　＋';
- };
- expand.onclick=()=>{
-   const all=expand.getAttribute('aria-expanded')==='true';
-   expand.setAttribute('aria-expanded',!all);
-   updateFaq();
-   if(all)one('#faq').scrollIntoView();
- };
- search.addEventListener('input',updateFaq);
- if(location.hash.startsWith('#index-q'))expand.setAttribute('aria-expanded','true');
- updateFaq();
+const search=one('.find input'), expand=one('.expand');
+const questions=[...document.querySelectorAll('.faq-list details')];
+const initialCount=4;
+const normalize=text=>text.normalize('NFKC').toLowerCase().replace(/申し?込(み)?/g,'申込');
+function updateFaq(){
+  const terms=normalize(search.value.trim()).split(/[、,\s]+/).filter(Boolean);
+  const all=!expand||expand.getAttribute('aria-expanded')==='true';
+  let count=0;
+  questions.forEach((item,index)=>{
+    const content=normalize(item.textContent+' '+(item.dataset.search||''));
+    const match=terms.every(term=>content.includes(term));
+    item.hidden=terms.length ? !match : !all&&index>=initialCount;
+    if(!item.hidden)count++;
+  });
+  one('.count').textContent=!terms.length?'':count?count+'件の質問':'一致する質問がありません。別の言葉で検索してください。';
+  if(expand){
+    expand.hidden=terms.length>0;
+    expand.textContent=all?initialCount+'件に戻す　−':'全'+questions.length+'件を表示　＋';
+  }
 }
+if(search){
+  search.addEventListener('input',updateFaq);
+  addEventListener('pageshow',updateFaq);
+  updateFaq();
+}
+if(expand){
+  expand.onclick=()=>{
+    const closing=expand.getAttribute('aria-expanded')==='true';
+    expand.setAttribute('aria-expanded',String(!closing));
+    updateFaq();
+    const target=closing?search:questions[initialCount].querySelector('summary');
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:closing?'start':'nearest'});
+  };
+}
+document.querySelectorAll('.copy').forEach(b=>{
+  const node=b.previousElementSibling, label=b.textContent;
+  let timer;
+  b.setAttribute('aria-live','polite');
+  b.onclick=async()=>{
+    clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(node.textContent.trim());
+      b.textContent='コピーしました';
+    }catch{
+      getSelection().selectAllChildren(node);
+      b.textContent='選択した文字をコピーしてください';
+    }
+    timer=setTimeout(()=>b.textContent=label,3500);
+  };
+});

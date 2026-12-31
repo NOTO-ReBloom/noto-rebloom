@@ -114,3 +114,41 @@ body .mast{padding-inline:3%;gap:3px}
 }
 .site .error-guide a{display:block;padding-block:16px;border-bottom:1px solid var(--line)}
 .site .error-guide a>*{margin-right:16px}
+
+/* 読みやすい行長と、操作中の目印 */
+.site main :is(h1,h2,h3){text-wrap:balance;line-break:strict}
+.site main :is(p,li,dd,summary){line-break:strict;overflow-wrap:anywhere}
+.site main :is(.split-story,.contact-card,.project-hub-hero,.page-hero,.letter) p:not(.eyebrow){max-inline-size:44em}
+.site main :is(.contact-topic,.media-asset,.journal-entry) p{line-height:1.95}
+.site main .finished{display:inline-block;vertical-align:middle;color:#564261;font:600 12px/1.6 var(--face);padding:2px 9px;margin-left:12px;border-radius:3px;background:#f3eaf6;letter-spacing:.05em}
+.site .faq-list .count:empty{display:none}
+.site .faq-list .count{color:#522269;font-size:14px}
+.site .faq-list .find input{border-color:#94849c;border-radius:5px;padding:13px 16px}
+.site .faq-list .find input::placeholder{color:#716775}
+.site main .faq-list summary{padding-block:19px;gap:12px;line-height:1.65}
+.site .faq-list summary:before{flex:none;width:20px}
+.site .faq-list summary:after{flex:none}
+.site .faq-list details[open]>summary{color:#58246d;border-color:#ab8fb6}
+.site .faq-list details[open] p{margin:0;padding:17px 20px 19px 32px;line-height:1.95;background:#faf6fc;color:#35243f}
+.site .faq-list details[open] p a{color:#592570;background-color:#faf6fc;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.site .faq-list [hidden]{display:none}
+.site .faq-list .expand{min-height:48px;cursor:pointer}
+.site .helping .support-note{margin:8px auto 19px;font-size:15px}
+.site.partner .mail+.copy{display:flex;margin:14px 0;padding:8px 16px;font-size:14px}
+.site .journal-entry time{font-variant-numeric:tabular-nums}
+.site :is(.journal-entry,.media-asset,.playbook-step) h3{line-height:1.6}
+.site :is(.journal-entry,.media-asset,.contact-topic) a{display:inline-block;padding-block:5px}
+body :is(.mast,main,footer) :is(a,button,input,summary):focus-visible{outline:3px solid #673580;outline-offset:3px;box-shadow:0 0 0 3px white}
+body .bottom a:focus-visible{outline-color:#ffdc69}
+@media(max-width:1120px){
+ body .mast #links.shown{max-height:calc(100dvh - 70px);overscroll-behavior:contain;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+}
+@media(max-width:800px){
+ .site:not(.index,.event) main h1 br{display:block}
+ .site:not(.index,.partner,.event) main h1{font-size:clamp(21px,6.4vw,36px);line-height:1.5}
+ .site main .finished{font-size:11px;margin-left:8px;padding:2px 7px}
+ .site main .faq-list summary{font-size:15px;gap:8px}
+ .site .faq-list details[open] p{font-size:15px;padding:14px 12px 16px 15px}
+ .site main .faq-list input{font-size:16px}
+ .site :is(.invite h2,.journal-entry h3){text-wrap:balance}
+}

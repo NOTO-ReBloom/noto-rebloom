@@ -6,19 +6,19 @@
 window.RB_CONTENT = Object.freeze({
   currentStatus: Object.freeze({
     headingLines: Object.freeze(["9月20日の経験を、", "次の活動に生かします。"]),
-    lead: "泥ん子運動会2026は終了しました。開催後の記録を整理し、次年度の運営に使えるようまとめています。",
+    lead: "泥ん子運動会2026は終了しました。当日の写真や収支を公開し、準備で分かったことを次の学生に引き継いでいます。",
     items: Object.freeze([
       Object.freeze({
         label: "イベント",
         title: "開催終了",
-        description: "2026年9月20日の開催レポートと活動動画を公開中",
+        description: "2026年9月20日の開催レポートと活動動画を公開しています。",
         href: "report.html",
         linkLabel: "開催レポート"
       }),
       Object.freeze({
         label: "土地",
         title: "2027年春へ",
-        description: "今回使用した土地はレンコン栽培への活用を予定",
+        description: "会場の田んぼには、レンコンが植えられる予定です。",
         href: "learn.html",
         linkLabel: "土地と企画"
       }),
@@ -32,7 +32,7 @@ window.RB_CONTENT = Object.freeze({
       Object.freeze({
         label: "連携",
         title: "協賛パートナー募集",
-        description: "2027年の活動への協賛や物品提供についてご相談を受け付けています",
+        description: "2027年の活動へのご協賛や物品提供について、ご相談を受け付けています。",
         href: "partner.html#partnership",
         linkLabel: "協賛・協力"
       })
@@ -44,7 +44,7 @@ window.RB_CONTENT = Object.freeze({
       featured: true,
       category: "動画",
       title: "活動動画が完成しました",
-      description: "泥ん子運動会2026の当日の様子をまとめた動画を公開しました。写真だけでは伝わりにくい、田んぼの空気や参加者の表情も見ることができます。",
+      description: "泥ん子運動会2026の動画を公開しました。田んぼでの競技や、子どもたちと学生が泥だらけで笑う様子をご覧ください。",
       href: "https://youtu.be/320Msvza8g0",
       linkLabel: "YouTubeで見る"
     }),
@@ -52,8 +52,8 @@ window.RB_CONTENT = Object.freeze({
       date: "2026-10-01",
       featured: false,
       category: "掲載",
-      title: "Mebaellでの掲載が始まりました",
-      description: "MebaellにNOTO Re:Bloomの団体ページが公開されました。活動を知ってもらう新しい窓口になりました。",
+      title: "Mebaellに団体ページを開設しました",
+      description: "NOTO Re:Bloomの活動や、私たちが大切にしていることを紹介しています。",
       href: "https://mebaell.com/org-noto-re-bloom",
       linkLabel: "掲載ページを見る"
     }),
@@ -62,7 +62,7 @@ window.RB_CONTENT = Object.freeze({
       featured: true,
       category: "開催",
       title: "泥ん子運動会2026を開催しました",
-      description: "珠洲市若山町洲巻の田んぼで、5つの泥競技とRe:Bloomレンゲカップを実施しました。競技参加者15名、見学を含め約30名が会場に集まりました。",
+      description: "珠洲市若山町洲巻の田んぼに、見学の方を含めて約30名が集まりました。15名が5種目の競技に参加し、競技後はレンゲの種をまいたカップを作りました。",
       href: "report.html",
       linkLabel: "開催レポート"
     }),
@@ -71,7 +71,7 @@ window.RB_CONTENT = Object.freeze({
       featured: true,
       category: "発表",
       title: "RE-BOOST STUDIOで活動を発表",
-      description: "金沢香林坊で、これまでの活動と翌日に控えた泥ん子運動会について発表しました。",
+      description: "金沢市の香林坊で、これまでの活動と翌日に控えた泥ん子運動会について発表しました。",
       href: "https://reboost-studio.jp/",
       linkLabel: "RE-BOOST STUDIO"
     }),
