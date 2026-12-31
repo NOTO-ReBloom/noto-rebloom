@@ -72,8 +72,8 @@ window.RB_CONTENT = Object.freeze({
       category: "発表",
       title: "RE-BOOST STUDIOで活動を発表",
       description: "金沢市の香林坊で、これまでの活動と翌日に控えた泥ん子運動会について発表しました。",
-      href: "https://reboost-studio.jp/",
-      linkLabel: "RE-BOOST STUDIO"
+      href: "https://www.instagram.com/p/DcF4fvGkrkQ/",
+      linkLabel: "発表会の案内を見る"
     }),
     Object.freeze({
       date: "2026-08-15",
