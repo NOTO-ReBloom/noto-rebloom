@@ -20,13 +20,13 @@ const puppeteer=require('puppeteer-core');
         const s=getComputedStyle(el),r=el.getBoundingClientRect();
         return s.display!=='none'&&s.visibility!=='hidden'&&Number(s.opacity)>0&&r.width>8&&r.height>8;
       };
-      const hero=document.querySelector('.hero--home');
+      const hero=document.querySelector('.cover');
       const h1=hero?.querySelector('h1');
-      const photo=hero?.querySelector('.photo-frame--home-venue img');
-      const media=hero?.querySelector('.hero-media');
+      const photo=hero?.querySelector('#photo');
+      const media=hero?.getBoundingClientRect();
       const photoRect=photo?.getBoundingClientRect();
       const photoStyle=photo?getComputedStyle(photo):null;
-      const buttons=[...hero?.querySelectorAll('.button-row .btn')||[]];
+      const buttons=[...hero?.querySelectorAll('.pill,.sub,.badge')||[]];
       const otherSections=[...document.querySelectorAll('main>section')].filter(el=>el!==hero&&visible(el));
       const firstOtherTop=otherSections.length?Math.min(...otherSections.map(el=>el.getBoundingClientRect().top)):99999;
       return{
@@ -41,6 +41,7 @@ const puppeteer=require('puppeteer-core');
         photoTop:photoRect?.top??99999,
         titleTop:h1?.getBoundingClientRect().top??99999,
         photoFit:photoStyle?.objectFit||'',
+        coverAspect:media.width/media.height,
         photoAspect:photoRect&&photoRect.height?photoRect.width/photoRect.height:0,
         naturalAspect:photo?.naturalHeight?photo.naturalWidth/photo.naturalHeight:0,
         firstOtherTop,
@@ -54,10 +55,10 @@ const puppeteer=require('puppeteer-core');
     if(!data.photoVisible||!data.photoLoaded)failures.push({width,kind:'hero-photo',data});
     if(!(data.photoTop<data.titleTop))failures.push({width,kind:'photo-not-first',photoTop:data.photoTop,titleTop:data.titleTop});
     if(!(data.photoTop<data.firstOtherTop))failures.push({width,kind:'hero-not-first-section',photoTop:data.photoTop,firstOtherTop:data.firstOtherTop});
-    if(data.photoFit!=='contain')failures.push({width,kind:'photo-fit',fit:data.photoFit});
-    if(data.naturalAspect&&Math.abs(data.photoAspect-data.naturalAspect)>.03)failures.push({width,kind:'photo-cropped-or-distorted',photoAspect:data.photoAspect,naturalAspect:data.naturalAspect});
-    if(!/M PLUS Rounded 1c/i.test(data.h1Font))failures.push({width,kind:'heading-font',font:data.h1Font});
-    if(!/Noto Sans JP/i.test(data.bodyFont))failures.push({width,kind:'body-font',font:data.bodyFont});
+    if(data.photoFit!=='cover')failures.push({width,kind:'photo-fit',fit:data.photoFit});
+    if(data.naturalAspect&&Math.abs(data.photoAspect-data.coverAspect)>.03)failures.push({width,kind:'photo-does-not-fill-cover',photoAspect:data.photoAspect,naturalAspect:data.naturalAspect});
+    if(!/Yusei Magic/i.test(data.h1Font))failures.push({width,kind:'heading-font',font:data.h1Font});
+    if(!/Noto Sans CJK JP/i.test(data.bodyFont))failures.push({width,kind:'body-font',font:data.bodyFont});
     if(data.visibleButtons<3)failures.push({width,kind:'hero-buttons',visible:data.visibleButtons});
     if(data.overflow)failures.push({width,kind:'overflow'});
     if(!data.h1Text.includes('能登とのつながり'))failures.push({width,kind:'headline-copy',text:data.h1Text});

@@ -69,6 +69,11 @@ if(copyFailures.length){
       const response=await page.goto('http://127.0.0.1:8000/'+file,{waitUntil:'networkidle0',timeout:30000});
       await new Promise(r=>setTimeout(r,file==='diagnosis.html'?900:300));
 
+      if(file==='index.html'){
+        await page.click('.archive>summary');
+        for(const item of await page.$$('.archive .extra>summary'))await item.click();
+        await page.waitForSelector('#students .album img',{visible:true});
+      }
       if(file==='diagnosis.html'){
         const atlasLink=await page.$('a[href="#flower-atlas"]');
         if(atlasLink)await atlasLink.click();
@@ -120,11 +125,11 @@ if(copyFailures.length){
           })
           .map(img=>({src:img.getAttribute('src'),w:img.getBoundingClientRect().width,h:img.getBoundingClientRect().height}));
         const mainVisiblePhotos=[...document.querySelectorAll('main img')].filter(visible);
-        const nav=document.querySelector('.site-nav');
-        const toggle=document.querySelector('.menu-button,.menu-toggle');
+        const nav=document.querySelector('#links,.site-nav');
+        const toggle=document.querySelector('.mast .menu,.menu-button,.menu-toggle');
         const universalChrome={
-          partnerStripVisible:visible(document.querySelector('.site-partner-strip--universal')),
-          partnerLogoCount:[...document.querySelectorAll('.site-partner-strip--universal .site-partner-strip__logo')].filter(visible).length,
+          partnerStripVisible:visible(document.querySelector('.site-partner-strip--universal,#partners,#current-partners')),
+          partnerLogoCount:[...document.querySelectorAll('.site-partner-strip--universal .site-partner-strip__logo,.partners .mark,.collaborators .site-partner-strip__logo,.industry-partner-logo')].filter(visible).length,
           footerVisible:visible(document.querySelector('.rb-footer--universal')),
           footerSocialCount:[...document.querySelectorAll('.rb-footer--universal .rb-footer-social a')].filter(visible).length,
           headerSocialCount:[...document.querySelectorAll('.rb-header-social a')].filter(visible).length,
@@ -179,7 +184,7 @@ if(copyFailures.length){
           minPhotoCount,
           navVisible:visible(nav),
           toggleVisible:visible(toggle),
-          toggleSelector:toggle?.classList.contains('menu-button')?'.menu-button':toggle?'.menu-toggle':null,
+          toggleSelector:toggle?.matches('.mast .menu')?'.mast .menu':toggle?.classList.contains('menu-button')?'.menu-button':toggle?'.menu-toggle':null,
           diagnosisHeroFont:document.body.classList.contains('page-diagnosis')?getComputedStyle(document.querySelector('.page-hero--diagnosis h1')).fontFamily:null,
           universalChrome,
           whiteOnLight,
@@ -199,7 +204,7 @@ if(copyFailures.length){
         const warnings=[];
 
         scrollTo(0,0);
-        const header=document.querySelector('.site-header');
+        const header=document.querySelector('.mast,.site-header');
         const firstMain=[...document.querySelectorAll('main h1,main .eyebrow,main p')].find(visible);
         if(visible(header)&&visible(firstMain)){
           const hr=header.getBoundingClientRect(),fr=firstMain.getBoundingClientRect();
@@ -272,14 +277,14 @@ if(copyFailures.length){
       if(data.brokenVisible.length) failures.push({file,width,kind:'broken-visible-images',images:data.brokenVisible});
       if(data.zeroSizeVisible.length) failures.push({file,width,kind:'zero-size-visible-images',images:data.zeroSizeVisible});
       if(data.visiblePhotoCount<data.minPhotoCount) failures.push({file,width,kind:'too-few-visible-photos',visible:data.visiblePhotoCount,min:data.minPhotoCount});
-      if(file==='diagnosis.html'&&!/M PLUS Rounded 1c/i.test(data.diagnosisHeroFont||'')) failures.push({file,width,kind:'diagnosis-heading-font',font:data.diagnosisHeroFont});
+      if(file==='diagnosis.html'&&!/Yusei Magic/i.test(data.diagnosisHeroFont||'')) failures.push({file,width,kind:'diagnosis-heading-font',font:data.diagnosisHeroFont});
       if(jsErrors.length) failures.push({file,width,kind:'js-errors',errors:jsErrors});
       if(contrastViolations.length) failures.push({file,width,kind:'color-contrast',violations:contrastViolations});
       const realConsoleErrors=consoleErrors.filter(x=>!/favicon\.ico/i.test(x));
       if(realConsoleErrors.length) failures.push({file,width,kind:'console-errors',errors:realConsoleErrors});
 
       if(data.universalChrome.headerSocialCount<2||data.universalChrome.headerSocialIconCount<2) failures.push({file,width,kind:'header-social-missing',chrome:data.universalChrome});
-      if(width>820){
+      if(width>1120){
         if(!data.navVisible) failures.push({file,width,kind:'desktop-nav-hidden'});
       }else{
         if(!data.toggleVisible) failures.push({file,width,kind:'mobile-toggle-hidden',selector:data.toggleSelector});
@@ -290,7 +295,7 @@ if(copyFailures.length){
           await page.click(selector);
           await new Promise(r=>setTimeout(r,120));
           const opened=await page.evaluate((selector)=>{
-            const n=document.querySelector('.site-nav');
+            const n=document.querySelector('#links,.site-nav');
             const b=document.querySelector(selector);
             if(!n||!b)return false;
             const s=getComputedStyle(n),r=n.getBoundingClientRect();

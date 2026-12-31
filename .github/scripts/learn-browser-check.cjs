@@ -32,7 +32,7 @@ const expected=[
     desktop[label]={visible,min};
     if(visible<min)failures.push({kind:'content',label,visible,min});
   }
-  desktop.nav=await visibleCount('.site-nav');
+  desktop.nav=await visibleCount('#links');
   desktop.photos=await page.$$eval('main img',imgs=>imgs.filter(img=>{
     const s=getComputedStyle(img),r=img.getBoundingClientRect();
     return s.display!=='none'&&s.visibility!=='hidden'&&Number(s.opacity)>0&&r.width>8&&r.height>8&&img.naturalWidth>0&&img.naturalHeight>0;
@@ -43,19 +43,19 @@ const expected=[
   await page.setViewport({width:375,height:812});
   await page.reload({waitUntil:'networkidle0',timeout:30000});
   const before={
-    button:await visibleCount('.menu-button'),
-    nav:await visibleCount('.site-nav')
+    button:await visibleCount('.mast .menu'),
+    nav:await visibleCount('#links')
   };
   if(!before.button||before.nav)failures.push({kind:'mobile-before',before});
-  await page.click('.menu-button');
+  await page.click('.mast .menu');
   await new Promise(r=>setTimeout(r,120));
   const after=await page.evaluate(()=>({
     nav:(()=>{
-      const el=document.querySelector('.site-nav');if(!el)return false;
+      const el=document.querySelector('#links');if(!el)return false;
       const s=getComputedStyle(el),r=el.getBoundingClientRect();
       return s.display!=='none'&&s.visibility!=='hidden'&&Number(s.opacity)>0&&r.width>8&&r.height>8;
     })(),
-    expanded:document.querySelector('.menu-button')?.getAttribute('aria-expanded'),
+    expanded:document.querySelector('.mast .menu')?.getAttribute('aria-expanded'),
     menuOpen:document.body.classList.contains('menu-open')
   }));
   if(!after.nav||after.expanded!=='true'||!after.menuOpen)failures.push({kind:'mobile-after',after});
