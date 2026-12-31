@@ -31,14 +31,58 @@ addEventListener('DOMContentLoaded',()=>{
 addEventListener('scroll',()=>one('#meter').style.width=100*scrollY/(document.documentElement.scrollHeight-innerHeight||1)+'%',{passive:true});
 document.querySelectorAll('.partners a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)reveal()}));
 if(one('.cover')){
- const slides=[['group','洲巻の田んぼに集まった参加者とスタッフ'],['child','泥だらけで遊ぶ子どもと学生'],['game','競技を楽しむ参加者']];
- let i=0;
- document.querySelectorAll('.cover button').forEach((button,n)=>button.onclick=()=>{
-  i=(i+(n?1:2))%3;
-  one('#photo').src='assets/event-2026/'+slides[i][0]+'.webp';
-  one('#photo').alt=slides[i][1];
-  one('.cover aside span').textContent='0'+(i+1)+' / 03';
+ const photos=[
+  ['group','洲巻の田んぼに集まった参加者とスタッフ'],
+  ['child','一緒に泥だらけになった子どもと学生スタッフ'],
+  ['game','田んぼの中で競技を楽しむ子どもたち'],
+  ['cup-making','競技のあと、レンゲカップを作る参加者たち'],
+  ['cup','家に持ち帰るRe:Bloomレンゲカップ']
+ ];
+ const modal=one('#lightbox'), image=one('#photo'), full=one('#full-photo');
+ let slide=0;
+ const number=()=>String(slide+1).padStart(2,'0')+' / '+String(photos.length).padStart(2,'0');
+ function sync(){
+   full.src=image.src;
+   full.alt=image.alt;
+   modal.querySelector('figcaption').textContent=image.alt;
+   modal.querySelector('span').textContent=number();
+ }
+ function change(dir){
+   slide=(slide+dir+photos.length)%photos.length;
+   const [key,label]=photos[slide];
+   image.src='assets/event-2026/'+key+'.webp';
+   image.alt=label;
+   one('.cover aside span').textContent=number();
+   if(modal.open) sync();
+   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+     (modal.open?full:image).animate([{opacity:.6},{opacity:1}],{duration:300});
+ }
+ for(const selector of ['.cover aside','#lightbox>div']){
+   one(selector).querySelectorAll('button').forEach((el,i)=>el.onclick=()=>change(i?1:-1));
+ }
+ one('.expand-photo').onclick=()=>{sync();modal.showModal()};
+ one('.dismiss').onclick=()=>modal.close();
+ modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+ modal.addEventListener('keydown',e=>{
+   if(e.key==='ArrowRight')change(1);
+   if(e.key==='ArrowLeft')change(-1);
  });
+ for(const el of [one('.daylight'),full]){
+   let start;
+   el.addEventListener('pointerdown',e=>{if(e.isPrimary)start=[e.clientX,e.clientY]});
+   el.addEventListener('pointercancel',()=>{start=null});
+   el.addEventListener('pointerup',e=>{
+     if(!start||!e.isPrimary)return;
+     const dx=e.clientX-start[0],dy=e.clientY-start[1];
+     start=null;
+     if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){
+       change(dx<0?1:-1);
+       const absorb=ev=>{ev.preventDefault();ev.stopImmediatePropagation()};
+       el.addEventListener('click',absorb,{once:true,capture:true});
+       setTimeout(()=>el.removeEventListener('click',absorb,true),400);
+     }
+   });
+ }
 }
 const search=one('.find input');
 if(search)search.oninput=()=>{
