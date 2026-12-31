@@ -99,6 +99,20 @@ const puppeteer=require('puppeteer-core');
     throw new Error('Photography caption/credit regression: '+JSON.stringify(photoPresentation));
   }
 
+  // Test the rendered grid, since CSS can override a card's hidden attribute.
+  const filters=await page.evaluate(()=>{
+    const buttons=[...document.querySelectorAll('[data-atlas-filter]')];
+    return [...buttons.slice(1),buttons[0]].map(button=>{
+      button.click();
+      const group=button.dataset.atlasFilter;
+      const shown=[...document.querySelectorAll('.flower-atlas-card')].filter(card=>card.getClientRects().length);
+      return {group,count:shown.length,correct:group==='all'||shown.every(card=>card.dataset.flowerGroup===group)};
+    });
+  });
+  if(filters.length!==5||filters.some(f=>!f.correct||f.count!==(f.group==='all'?32:8))){
+    throw new Error('Flower atlas filters: '+JSON.stringify(filters));
+  }
+
   await page.evaluate(()=>document.getElementById('startDiagnosis').click());
   for(let i=0;i<40;i++){
     const state=await page.evaluate(()=>({

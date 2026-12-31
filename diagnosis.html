@@ -30,7 +30,10 @@
 }
 </style>
 <link href="site-finish-20261004.css?v=3" rel="stylesheet"/>
-<link href="bloom.css" rel="stylesheet"/><script defer="" src="bloom.js?v=review27"></script><link href="fieldnotes.css?v=review27" rel="stylesheet"/></head><body class="page-diagnosis rb-unified">
+<link href="bloom.css" rel="stylesheet"/><script defer="" src="bloom.js?v=review27"></script><link href="fieldnotes.css?v=review27" rel="stylesheet"/><style>
+/* Keep filtered flowers out of the grid even when the legacy card styles load last. */
+#flowerAtlasGrid .flower-atlas-card[hidden]{display:none!important}
+</style></head><body class="page-diagnosis rb-unified">
 <div aria-hidden="true" class="scroll-progress"><span></span></div>
 <a class="jump" href="#main">本文へ</a><header class="mast" id="top"><a class="word" href="index.html"><img alt="NOTO Re:Bloom" height="64" src="assets/perf/noto-rebloom-logo-220.webp" width="73"/></a>
 <button aria-controls="links" aria-expanded="false" class="menu">メニュー　☰</button>
@@ -82,7 +85,7 @@
 </div></div><div class="container flower-atlas" id="flower-atlas">
 <div class="flower-atlas-heading reveal">
 <div><p class="eyebrow"><span>花の図鑑</span></p><h2>32種類の花を一覧で見る。</h2><p>実際の花の写真、主な花言葉の一例、開花時期、タイプの短い特徴を一覧にしました。気になる花を選ぶと、詳しいプロフィールを読めます。</p></div>
-<div aria-label="花グループで絞り込む" class="flower-atlas-filters">
+<div role="group" aria-label="花グループで絞り込む" class="flower-atlas-filters">
 <button aria-pressed="true" class="is-active" data-atlas-filter="all" type="button">すべて</button>
 <button aria-pressed="false" data-atlas-filter="太陽の花" type="button">太陽</button>
 <button aria-pressed="false" data-atlas-filter="風の花" type="button">風</button>
@@ -246,5 +249,5 @@
 <div class="diagnosis-mobile-start"><button id="mobileStartDiagnosis" type="button">花タイプ診断を始める <span>約4〜6分</span></button></div>
 <button aria-label="ページ上部へ戻る" class="back-top" type="button">↑</button>
 <script defer="" src="diagnosis-shell.js?v=20260927perf1"></script>
-<script defer="" src="diagnosis-loader-2026.js?v=20260930language4"></script>
+<script defer="" src="diagnosis-loader-2026.js?v=atlas27"></script>
 <script defer src="plant-art-20260929.js?v=21"></script></body></html>

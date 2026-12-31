@@ -101,11 +101,19 @@
     }
   },true); // flower-atlas-link
 
-  addEventListener('hashchange',()=>{
-    if(location.hash==='#flower-atlas'&&!loaded)loadCore().catch(()=>{});
-  });
-
   const atlas=document.getElementById('flower-atlas');
+  async function openAtlasFromHash(){
+    if(!atlas||location.hash!=='#flower-atlas')return;
+    try{
+      await loadCore();
+      await document.fonts.ready;
+      requestAnimationFrame(()=>{
+        if(location.hash==='#flower-atlas')atlas.scrollIntoView({behavior:'instant',block:'start'});
+      });
+    }catch(error){console.error('Flower atlas unavailable',error)}
+  }
+  addEventListener('hashchange',openAtlasFromHash);
+  openAtlasFromHash();
   let io=null;
   const stopAtlasWatch=()=>{
     io?.disconnect();
